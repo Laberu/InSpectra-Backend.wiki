@@ -4,7 +4,7 @@
 ## Endpoints
 
 ### User Registration
-**POST /signup**  
+**POST /signup**
 Creates a new user.
 
 **Request Body:**
