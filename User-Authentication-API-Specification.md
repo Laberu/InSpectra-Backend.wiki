@@ -20,7 +20,7 @@ Responses:
 * 200 OK: User created successfully.
 * 500 Internal Server Error: User already exists or other error.
 
-## User Login
+### User Login
 
 **POST /signin**
 Logs in a user and issues tokens.
